@@ -1,0 +1,17 @@
+{
+  "name": "ai_agent",
+  "version": "1.0.0",
+  "description": "Building Ai Agent who Answer Using Tool",
+  "main": "Index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@google/genai": "^1.41.0",
+    "dotenv": "^17.3.1",
+    "readline-sync": "^1.4.10"
+  }
+}
